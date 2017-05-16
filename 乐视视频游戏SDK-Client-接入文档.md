@@ -96,7 +96,7 @@ void login(Activity   activity , LoginCallback callback)
 ```
 
 参数|描述
-:------------------:|:------------------:
+|:------------------:|:------------------:
 Activity          | 当前所在Activity实例
 LoginCallback     | 账号登录回调接口
 isSwitchAccounts  | 默认为false,本版本目前不支持切换账号功能
@@ -146,7 +146,7 @@ mLeGameSDK.login(this , loginCallback);
 userInfo具体用户信息如下表：
 
 返回字段 | 说明 | 样例
-:--------:|:-----:|:------:
+|:--------:|:-----:|:------:
 letv_uid | 授权账户的乐视id | 59200145
 nickname | 授权账户的乐视账号昵称 | 会飞的鱼
 access_token | 授权access token | Ce80jkjkjldsfeweokokmmsdfhj#$%
@@ -199,7 +199,7 @@ void pay(Activity activity , LePayInfo   tradeinfo, PayCallback callback)
 参数:
 
 参数 | 描述
-:----------:|:---------------------:
+|:----------:|:---------------------:
 Activity    | 当前所在的Activity实例
 LePayInfo   | 支付Bean参数
 PayCallback | 支付回调接口
@@ -207,7 +207,7 @@ PayCallback | 支付回调接口
 LePayInfo参数：
 
                  参数名 |含义                  | 是否必填 | 类型/最大长度 | 说明
-:---------------------:|-------------------|-----------------|---------------|------------------
+|:---------------------:|-------------------|-----------------|---------------|------------------ |
 letv_user_id           | 乐视集团用户id | 是  | String 40  | 乐视集团用户id
 letv_user_access_token | 用户授权token  | 是 | String 32 | 用户授权token ，账号登录成功，并授权后，返回授权token。
 notify_url             | 接收支付结果异步通知的地址 | 是 | String 200 | 支付成功后，支付平台服务端通过此url，异步通知cp支付结果。
@@ -269,8 +269,8 @@ private PayCallback payCallback = new PayCallback() {
 
 #### 同步回调参数：
 
-参数名称 | 含义 | 是否必填 | 类型 | 说明
--------|------|--------|------|------
+|参数名称 | 含义 | 是否必填 | 类型 | 说明
+|-------|------|--------|------|------
 app_id | 应用AppId | Y | String | 开放平台上申请的app_id
 out_trade_no | 乐视平台流水号 |  Y | String
 lepay_order_no |支付平台流水号 | Y | String
@@ -282,7 +282,7 @@ product_name | 商品名称 | Y | String | 商品名称
 
 #### 支付结果status定义
 
-     返回值 | 描述  
+ |    返回值 | 描述  
 ---|---
 SUCCESS | 支付成功
        FAILT | 支付失败
@@ -298,7 +298,7 @@ COINLOCKUSER | 支付账号异常
 结果信息errorMessage（部分，以实际情况为准）如下：
 
                        返回值 | 描述
------------------------------|-----------------
+|----------------------------|-----------------
 TRADE_NOT_ALLOWED_PAY        | 不允许支付
 ILLEGAL_SIGN                 | 签名不正确
 ILLEGAL_ENCRYPT              | 加密不正确
@@ -324,7 +324,7 @@ ILLEGAL_TOKEN                | Access_token无效或者过期
 void exit(Activity activity , ExitCallback callback)
 ```
 #### 参数描述：
-         　       参数 | 描述
+|       　       参数 | 描述
 ----------------------|----------------
 Activity              | 当前所在Activity实例
 ExitCallback          | 退出回调对象
@@ -351,7 +351,9 @@ public void onBackPressed() {
 
 ### 6.生命周期接口（必接）
 
-#### 接口描述：　这个接口比较简单，只要在主Activity的onResume与onPause中调用LeGameSDK实例的resume(Context context)与　pause(Context context)函数即可．
+#### 接口描述：　
+
+这个接口比较简单，只要在主Activity的onResume与onPause中调用LeGameSDK实例的resume(Context context)与　pause(Context context)函数即可．
 
 #### 使用范例：
 ```
