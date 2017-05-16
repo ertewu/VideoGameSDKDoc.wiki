@@ -283,16 +283,16 @@ product_name | 商品名称 | Y | String | 商品名称
 #### 支付结果status定义
 
  |    返回值 | 描述  
----|---
-SUCCESS | 支付成功
-       FAILT | 支付失败
-    WAITTING | 等待支付
-      CANCEL | 取消支付
-   NONETWORK | 网络异常
-   UNDEFINED | /
-     PAYED   | 已经完成支付
-COINLOCKUSER | 支付账号异常
-        NONE | 未知情况
+|-------|------|
+| SUCCESS | 支付成功
+|       FAIL | 支付失败
+|    WAITTING | 等待支付
+|      CANCEL | 取消支付
+|   NONETWORK | 网络异常
+|   UNDEFINED |  未定义
+|     PAYED   | 已经完成支付
+|COINLOCKUSER | 支付账号异常
+|        NONE | 未知情况
 
 
 结果信息errorMessage（部分，以实际情况为准）如下：
