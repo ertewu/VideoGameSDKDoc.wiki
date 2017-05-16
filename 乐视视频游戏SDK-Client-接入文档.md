@@ -34,7 +34,7 @@ dependencies {
 
 2. 把LetvGameSDKWrapper文件夹直接复制到游戏工程目录下，在settings.gradle中加入':LetvGameSDKWrapper'　如图:
 
-![2017-05-12_16_49_28屏幕截图](http://i2.muimg.com/588926/369634933a51b726.png)
+![setting_gradle](https://github.com/ertewu/VideoGameSDKDoc/blob/master/img/setting_gradle.png?raw=true)
   
    然后进行sync gradle，就把Module加入到工程目录了．
 
