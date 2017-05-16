@@ -47,11 +47,11 @@ dependencies {
 
 效果如下：
 
-![2017-05-12_16_49_44屏幕截图](http://i2.muimg.com/588926/2f344d963155480e.png)
+![flat_dir_conf](https://github.com/ertewu/VideoGameSDKDoc/blob/master/img/flat_dir_config.png)
 
 如果不加入这个上边的代码，可能会产生如下图的错误：
 
-![2017-05-12_16_05_44屏幕截图](http://i2.muimg.com/588926/56ea3a8a94ab5fab.png)
+![lib_module_fail](https://raw.githubusercontent.com/ertewu/VideoGameSDKDoc/master/img/library_module_fail.png)
 
 
 
@@ -169,7 +169,7 @@ file_50*50  | 授权账户的50*50头像 | http://i3.letvimg.com/user/201410/30/
 ### 4.支付接口（必接）
 支付流程图:
 
-![pay_process](http://i1.piimg.com/588926/fd55557bae0f3129.png)
+![pay_process](https://raw.githubusercontent.com/ertewu/VideoGameSDKDoc/master/img/pay_process.png)
 
 流程说明：
 1. 构造订单数据：<br/>
