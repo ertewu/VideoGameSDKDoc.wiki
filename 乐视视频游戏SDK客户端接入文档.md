@@ -66,11 +66,12 @@ dependencies {
 
 ### 1.初始化接口（必接）
 ```
-void LeGameSDK init(Context context)
+void LeGameSDK init(Context context, InitCallback back)
 ```
 |参数|描述
 |:---:|:----:|
 |context|Application上下文
+|InitCallback | 初始化成功回调
 
 使用范例：
 ```
