@@ -73,6 +73,12 @@ void LeGameSDK init(Context context, InitCallback back)
 |context|Application上下文
 |InitCallback | 初始化成功回调
 
+|使用的Classs  | 类简介 
+|:------------:|:----:|
+| LeGameSDK    | LeGameSDK是SDK的对外实例，也是一个单例 ，所有对SDK的调用都通过这个对象来进行
+| InitCallback | InitCallback类是在LeGameSDK.java中的一个接口，只有一个回调函数 onSDKInitResult(String status,string msg),当成功时，status值为success; 否则为失败。msg是附加信息
+
+
 使用范例：
 ```
 public class BaseApplication extends Application {
