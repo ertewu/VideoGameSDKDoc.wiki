@@ -61,6 +61,8 @@ dependencies {
 * SDK初始化工作
 * 在游戏的主Ａctivity的生命周期回调函数onCreate()和onPause()中，加入SDK实例的回调
 * 进行登录，登出，支付接口的对接．
+而所有操作，com.le.legamesdk.LeGamesdk类的对象是SDK的对外实例，也是一个单例 ，所有对SDK的调用都通过这个对象来进行。下边的函数都是这个类的Public函数。
+
 
 具体如下：
 
@@ -75,7 +77,6 @@ void LeGameSDK init(Context context, InitCallback back)
 
 |使用的Classs  | 类简介 
 |:------------:|:----:|
-| LeGameSDK    | LeGameSDK是SDK的对外实例，也是一个单例 ，所有对SDK的调用都通过这个对象来进行
 | InitCallback | InitCallback类是在LeGameSDK.java中的一个接口，只有一个回调函数 onSDKInitResult(String status,string msg),当成功时，status值为success; 否则为失败。msg是附加信息
 
 
