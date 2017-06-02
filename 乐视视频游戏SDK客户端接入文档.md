@@ -73,11 +73,11 @@ dependencies {
 
 ### 1.初始化接口（必接）
 ```
-void LeGameSDK init(Context context, InitCallback back)
+void LeGameSDK init(Activity activity, InitCallback back)
 ```
 |参数|描述
 |:---:|:----:|
-|context|Application上下文
+|Activity | 生命周期最长的那个Activity，一般而言MainActivity，生命与Application一样长
 |InitCallback | 初始化成功回调
 
 |使用的Classs  | 类简介 
@@ -87,15 +87,17 @@ void LeGameSDK init(Context context, InitCallback back)
 
 使用范例：
 ```
-public class BaseApplication extends Application {
-    @Override
-    public void onCreate() {
-        super.onCreate();
-        LeGameSDK.init(this);
-    }
+public class MainActivity extends Activity  {
+	@Override
+	protected void onCreate(Bundle savedInstanceState) {
+		super.onCreate(savedInstanceState);
+                leGameSDK = LeGameSDK.init(this, initCallback);
+		setContentView(R.layout.activity_game);
 }
+		
 ```
-注意：如果因特殊原因不能自定义子类去继承Application,初始化方法可以在MainActivity中的onCreate()方法中调用,但是参数必须传getApplicationContext()。
+[comment]:<> (
+注意：如果因特殊原因不能自定义子类去继承Application,初始化方法可以在MainActivity中的onCreate()方法中调用,但是参数必须传getApplicationContext()。)
 
 ### 2.登录账户接口（必接）
 #### 授权流程:
