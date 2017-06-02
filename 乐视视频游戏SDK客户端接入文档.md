@@ -75,9 +75,9 @@ dependencies {
 ```
 void LeGameSDK init(Activity activity, InitCallback back)
 ```
-|参数|描述
-|:---:|:----:|
-|Activity | 一般而言是MainActivity，生命与Application一样长
+|参数 | 描述  |
+|:------:|:--------:|
+|Activity | App的MainActivity，生命与Application一样长
 |InitCallback | 初始化成功回调
 
 
