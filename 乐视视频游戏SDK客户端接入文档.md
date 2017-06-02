@@ -97,7 +97,7 @@ public class MainActivity extends Activity  {
 }
 		
 ```
-[//]: <> (注意：如果因特殊原因不能自定义子类去继承Application,初始化方法可以在MainActivity中的onCreate()方法中调用,但是参数必须传getApplicationContext()。)
+
 
 ### 2.登录账户接口（必接）
 #### 授权流程:
