@@ -109,6 +109,21 @@ error_code | 错误码
 error      | 错误信息
 status     | 返回值为0，请求失败
 
+错误码说明:
+错误(error) | 错误码(error_code)  | 错误描述 | 
+|:----:|:------:|:--------:|
+ERROR PARAMS | 1000 | 求参数错误,请正确传递参数
+ERROR CLIENT | 1001 | 错误的请求客户端来源
+ILLEGAL AUTHORIZE CODE | 1002 | 非法的授权code
+CLIENT AUTHENTICATION FAIL  | 1003 | 客户端认证失败，id或者秘钥错误
+CLIENT CODE NOT MATCH  | 1004  | 客户端与授权token不匹配
+NO AUTHENTICATION  | 1005 | 用户没有授权
+UNACCEPTABLE TOKEN | 1006 |  不符合要求的token 
+NO API AUTHENTICATION | 1007  | 没有api 授权
+SER NOT EXISTENT |  1008 | 用户不存在
+ AUTHORIZE FAIL  |500 | 授权失败
+USER AUTHORIZE FAIL | 501 | 用户授权失败 
+
 
 ## 附录:
 ### 1. 商户签名规则:
