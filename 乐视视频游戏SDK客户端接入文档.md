@@ -24,7 +24,7 @@
 
 ```
 dependencies {
-    compile("com.le.legamesdk:LetvGameSDK@aar")
+    compile("com.le.legamesdk:LetvGameSDKLib@aar")
     compile("com.levideo.account:LeAccountLib@aar")
     compile 'com.google.code.gson:gson:2.3.1'
     compile 'com.android.support:appcompat-v7:22.2.1'
