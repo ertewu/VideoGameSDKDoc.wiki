@@ -110,7 +110,8 @@ error      | 错误信息
 status     | 返回值为0，请求失败
 
 错误码说明:
-错误(error) | 错误码(error_code)  | 错误描述 | 
+
+| 错误(error) | 错误码(error_code)  | 错误描述 | 
 |:----:|:------:|:--------:|
 ERROR PARAMS | 1000 | 求参数错误,请正确传递参数
 ERROR CLIENT | 1001 | 错误的请求客户端来源
