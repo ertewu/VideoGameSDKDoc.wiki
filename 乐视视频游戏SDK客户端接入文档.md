@@ -77,10 +77,11 @@ void LeGameSDK init(Activity activity, InitCallback back)
 ```
 |参数|描述
 |:---:|:----:|
-|Activity | 生命周期最长的那个Activity，一般而言MainActivity，生命与Application一样长
+|Activity | 一般而言是MainActivity，生命与Application一样长
 |InitCallback | 初始化成功回调
 
-|使用的Classs  | 类简介 
+
+| 使用的类  | 类简介  |
 |:------------:|:----:|
 | InitCallback | InitCallback类是在LeGameSDK.java中的一个接口，只有一个回调函数 onSDKInitResult(String status,string msg),当成功时，status值为success; 否则为失败。msg是附加信息
 
@@ -96,8 +97,7 @@ public class MainActivity extends Activity  {
 }
 		
 ```
-[comment]:<> (
-注意：如果因特殊原因不能自定义子类去继承Application,初始化方法可以在MainActivity中的onCreate()方法中调用,但是参数必须传getApplicationContext()。)
+[//]: <> (注意：如果因特殊原因不能自定义子类去继承Application,初始化方法可以在MainActivity中的onCreate()方法中调用,但是参数必须传getApplicationContext()。)
 
 ### 2.登录账户接口（必接）
 #### 授权流程:
