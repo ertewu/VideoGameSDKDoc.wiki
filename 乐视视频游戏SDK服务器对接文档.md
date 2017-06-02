@@ -1,5 +1,6 @@
 乐视视频服务器SDK服务器对接文档
 
+
 ## 发货通知接口(必须接入)
 * 接口地址:在 SDK 端发起支付时将 notify_url 作为内部支付 Bean 参数传递
 * 接口说明:CP 配置的用于接收支付成功信息和发货通知的回调接口
@@ -69,3 +70,57 @@ t_trade_no=20160413192132122648700&pay_time=2016-04-13 19:21:53&price=0.01&produ
 111.206.212.57    <br/>
 111.206.212.155  <br/>
 
+## 服务器登陆校验接口
+   虽然游戏SDK的登陆功能，已经实现了登陆校验功能，但为了满足一些CP的需求，也提供以下校验accesstoken的接口
+
+* 接口地址:https://sso.le.com/oauthopen/userbasic 接口说明:获取用户基本信息
+* http请求方式:GET
+* 接口说明：获得用户基本信息
+
+### 请求参数:
+
+|   参数    |    格式 |  说明   |
+|:--------:|:--------:|:-------:|
+ client_id | string(必填）| 即appId 
+ uid       | string(必填）| 乐视uid 
+ access_token| string(必填）| 用户访问授权token 
+
+<br/>
+
+###返回结果：
+   返回参数格式： json
+请求成功返回
+```
+{ "request"=> "/oauthopen/userbasic" "result"=> { "letv_uid"=> "13567788",
+"nickname"=> "honeyxhl123" ,
+"file_300*300"=> "http://i2.letvimg.com/user/201302/18/136117282639.jpg", "file_200*200"=> "http://i1.letvimg.com/user/201302/18/1361172859181.jpg", "file_70*70"=> "http://i0.letvimg.com/user/201302/18/1361172859255.jpg", "file_50*50"=> "http://i0.letvimg.com/user/201302/18/1361172859390.jpg"
+} "status"=> int(1)
+}
+```
+返回参数说明：
+
+
+| 参数 |  说明 | 
+|:--:|:---:|
+request | 请求API接口
+result  | 返回结果
+status  | 返回值为1，标明请求成功
+
+result参数详细说明：
+
+参数 | 说明
+|:--:|:--:|
+letv_uid | 乐视uid 
+nickname | 乐视昵称
+file_300*300 | 头像文件，尺寸：298*298
+file_200*200 | 头像文件，尺寸：200*200
+file_70*70 | 头像文件， 尺寸: 70*70
+file_50*50 | 头像文件，尺寸：50*50
+
+请求失败返回：
+```
+{request: "/oauthopen/userbasic", error_code: 1000,
+error: "ERROR PARAMS",
+status: 0
+}
+```
