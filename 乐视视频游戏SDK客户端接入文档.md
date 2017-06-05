@@ -10,11 +10,11 @@
 
 
 ## 一，申请平台应用参数
-   集成SDK之前，首先需要游戏CP在乐视视频游戏的开放平台系统上进行App注册（或者联系运营人员进行内部申请），从而获得应用的AppId与AppKey。 每个应用都对应了唯一的AppId与AppKey，这两个值将会通过游戏程序作为参数传入到游戏SDK中，放到App的AndroidManifest.xml的meta_data中．字段名必须为 lepay_appid与lepay_appkey ,示例如下：
+   集成SDK之前，首先需要游戏CP在乐视视频游戏的开放平台系统上进行App注册（或者联系运营人员进行内部申请），从而获得应用的lepay_appid与lepay_appkey。 每个应用都对应了唯一的lepay_appid与lepay_appkey，这两个值将会通过游戏程序作为参数传入到游戏SDK中，放到App的AndroidManifest.xml的meta_data中．字段名必须为 lepay_appid与lepay_appkey(区分大小写） 。此外，也需要把lepaysdk_version的字段加入到meta-data中，当前版本为"2.0" .示例如下：
 
 ![meta_data](https://github.com/ertewu/VideoGameSDKDoc/blob/master/img/meta_data.png?raw=true)
  
-
+  
 
 
 ## 二，引入游戏SDK Ｍodule
