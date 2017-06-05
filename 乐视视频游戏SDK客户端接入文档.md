@@ -223,7 +223,7 @@ LePayInfo参数：
 
 |                 参数名 |含义                  | 是否必填 | 类型/最大长度 | 说明
 |:---------------------:|-------------------|-----------------|---------------|------------------ |
-letv_user_id           | 乐视集团用户id,即lepay_appid  | 是  | String 40  |   即lepay_appid 
+letv_user_id           | 乐视集团用户id | 是  | String 40  |  乐视集团用户id 
 letv_user_access_token | 用户授权token  | 是 | String 32 | 用户授权token ，账号登录成功，并授权后，返回授权token。
 notify_url             | 接收支付结果异步通知的地址 | 是 | String 200 | 支付成功后，支付平台服务端通过此url，异步通知cp支付结果。
 cooperator_trade_no    | 交易流水号 | 是 | String 64 | cp自定义订单号，每次调用接口传递流水号，在商户系统业务线或应用下唯一。
@@ -386,4 +386,3 @@ public void onBackPressed() {
 		leGameSDK.pause(this);
 	}
 ```
-
